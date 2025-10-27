@@ -1,0 +1,211 @@
+:root {
+  /* Colors (subset used on this screen) - from design system */
+  --color-ffffff: #ffffff;
+  --color-000000: #000000;
+  --color-121212: #121212;
+  --color-ff9c00: #ff9c00;
+  --color-d9d9d9: #d9d9d9;
+  --color-129575: #129575;
+  --color-303030: #303030;
+  --color-ffc107: #ffc107;
+  --color-ff3d00: #ff3d00;
+  --color-4caf50: #4caf50;
+  --color-1976d2: #1976d2;
+  --color-035b81: #035b81;
+
+  /* Typography tokens from typography_ref used */
+  --typo-60-family: 'Poppins', sans-serif;
+  --typo-60-size: 30px;
+  --typo-60-weight: 600;
+  --typo-60-line: 45px;
+  --typo-60-color: var(--color-000000);
+
+  --typo-61-family: 'Poppins', sans-serif;
+  --typo-61-size: 20px;
+  --typo-61-weight: 400;
+  --typo-61-line: 30px;
+  --typo-61-color: var(--color-121212);
+
+  --typo-62-family: 'Poppins', sans-serif;
+  --typo-62-size: 11px;
+  --typo-62-weight: 400;
+  --typo-62-line: 16.5px;
+  --typo-62-color: var(--color-ff9c00);
+  --typo-62-align: center;
+
+  --typo-63-family: 'Poppins', sans-serif;
+  --typo-63-size: 11px;
+  --typo-63-weight: 500;
+  --typo-63-line: 16.5px;
+  --typo-63-color: var(--color-000000);
+
+  --typo-64-family: 'Poppins', sans-serif;
+  --typo-64-size: 11px;
+  --typo-64-weight: 500;
+  --typo-64-line: 16.5px;
+  --typo-64-color: var(--color-d9d9d9);
+
+  --typo-65-family: 'Poppins', sans-serif;
+  --typo-65-size: 11px;
+  --typo-65-weight: 400;
+  --typo-65-line: 16.5px;
+  --typo-65-color: var(--color-d9d9d9);
+
+  --typo-66-family: 'Poppins', sans-serif;
+  --typo-66-size: 14px;
+  --typo-66-weight: 400;
+  --typo-66-line: 21px;
+  --typo-66-color: var(--color-121212);
+
+  --typo-67-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --typo-67-size: 15px;
+  --typo-67-weight: 500;
+  --typo-67-line: 17.9px;
+  --typo-67-color: #303030;
+
+  --typo-58-family: 'Poppins', sans-serif;
+  --typo-58-size: 16px;
+  --typo-58-weight: 600;
+  --typo-58-line: 24px;
+  --typo-58-color: var(--color-ffffff);
+
+  /* Styles resolved from design_system.styles used on this screen */
+  --style-10-bg: var(--color-ffffff);
+  --style-10-radius: 30px;
+
+  --style-11-bg: var(--color-129575);
+  --style-11-radius: 10px;
+
+  --style-12-bg: var(--color-ffffff);
+  --style-12-opacity: 0;
+
+  --style-18-bg: var(--color-121212);
+
+  --style-19-bg: var(--color-ff9c00);
+
+  --style-21-bg: var(--color-ffc107);
+  --style-22-bg: var(--color-ff3d00);
+  --style-23-bg: var(--color-4caf50);
+  --style-24-bg: var(--color-1976d2);
+
+  --style-28-border-color: var(--color-d9d9d9);
+  --style-28-border-width: 1px;
+
+  --style-29-bg: var(--color-d9d9d9);
+
+  --style-30-border-color: var(--color-d9d9d9);
+  --style-30-border-width: 1.5px;
+  --style-30-radius: 10px;
+
+  --style-32-bg: var(--color-121212);
+  --style-32-radius: 100px;
+
+  --style-33-bg: var(--color-303030);
+  --style-33-opacity: 0.4;
+
+  --style-34-bg: var(--color-303030);
+  --style-34-border-color: var(--color-4cd964);
+  --style-34-radius: 1.6px;
+
+  --style-126-bg: var(--color-ffffff);
+  --style-126-radius: 10px;
+  /* shadow_0: 0 0 5px 3px #696969 */
+  --shadow-0: 0 0 5px 3px #696969;
+
+  /* Utility spacing (not heavily used due to absolute placement) */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--style-10-bg);
+}
+
+.screen {
+  position: relative;
+  width: 375px;
+  height: 812px;
+  overflow: hidden;
+  background: var(--style-10-bg);
+  border-radius: var(--style-10-radius);
+  margin: 0 auto;
+}
+
+.container {
+  position: absolute;
+}
+
+.text {
+  position: absolute;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.rectangle {
+  position: absolute;
+}
+
+.icon, .img {
+  position: absolute;
+  display: block;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+/* Typography applications */
+.typo-60 { font-family: var(--typo-60-family); font-size: var(--typo-60-size); font-weight: var(--typo-60-weight); line-height: var(--typo-60-line); color: var(--typo-60-color); }
+.typo-61 { font-family: var(--typo-61-family); font-size: var(--typo-61-size); font-weight: var(--typo-61-weight); line-height: var(--typo-61-line); color: var(--typo-61-color); }
+.typo-62 { font-family: var(--typo-62-family); font-size: var(--typo-62-size); font-weight: var(--typo-62-weight); line-height: var(--typo-62-line); color: var(--typo-62-color); text-align: center; }
+.typo-63 { font-family: var(--typo-63-family); font-size: var(--typo-63-size); font-weight: var(--typo-63-weight); line-height: var(--typo-63-line); color: var(--typo-63-color); }
+.typo-64 { font-family: var(--typo-64-family); font-size: var(--typo-64-size); font-weight: var(--typo-64-weight); line-height: var(--typo-64-line); color: var(--typo-64-color); }
+.typo-65 { font-family: var(--typo-65-family); font-size: var(--typo-65-size); font-weight: var(--typo-65-weight); line-height: var(--typo-65-line); color: var(--typo-65-color); }
+.typo-66 { font-family: var(--typo-66-family); font-size: var(--typo-66-size); font-weight: var(--typo-66-weight); line-height: var(--typo-66-line); color: var(--typo-66-color); }
+.typo-67 { font-family: var(--typo-67-family); font-size: var(--typo-67-size); font-weight: var(--typo-67-weight); line-height: var(--typo-67-line); color: var(--typo-67-color); }
+.typo-58 { font-family: var(--typo-58-family); font-size: var(--typo-58-size); font-weight: var(--typo-58-weight); line-height: var(--typo-58-line); color: var(--typo-58-color); }
+
+/* Style tokens mapping */
+.style-2 { background-color: var(--color-ffffff); }
+.style-3 { background-color: var(--color-000000); color: var(--color-000000); }
+.style-18 { background-color: var(--color-121212); color: var(--color-121212); }
+.style-19 { background-color: var(--color-ff9c00); color: var(--color-ff9c00); }
+.style-21 { background-color: var(--color-ffc107); }
+.style-22 { background-color: var(--color-ff3d00); }
+.style-23 { background-color: var(--color-4caf50); }
+.style-24 { background-color: var(--color-1976d2); }
+.style-25 { opacity: 0.58; }
+.style-27 { opacity: 0; }
+.style-28 { border-top: var(--style-28-border-width) solid var(--style-28-border-color); }
+.style-29 { background-color: var(--style-29-bg); color: var(--style-29-bg); }
+.style-30 { border: var(--style-30-border-width) solid var(--style-30-border-color); border-radius: var(--style-30-radius); background: transparent; }
+.style-32 { background-color: var(--style-32-bg); border-radius: var(--style-32-radius); }
+.style-33 { background-color: var(--style-33-bg); opacity: var(--style-33-opacity); }
+.style-34 { background-color: var(--style-34-bg); border-radius: var(--style-34-radius); }
+.style-126 { background-color: var(--style-126-bg); border-radius: var(--style-126-radius); box-shadow: var(--shadow-0); }
+
+/* Big primary button */
+.button.style-11 {
+  position: absolute;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0;
+  padding: 0 20px;
+  border: none;
+  background-color: var(--style-11-bg);
+  border-radius: var(--style-11-radius);
+  cursor: pointer;
+}
+.button.style-11 .icon {
+  position: relative;
+}
+
+/* Accessibility and focus */
+.button:focus { outline: 2px solid rgba(0,0,0,0.15); outline-offset: 2px; }
+
+/* Images default */
+.img { object-fit: cover; }
